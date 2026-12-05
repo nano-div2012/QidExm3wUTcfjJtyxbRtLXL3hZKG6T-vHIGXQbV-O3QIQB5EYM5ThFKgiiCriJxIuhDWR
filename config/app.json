@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Free fire",
+  "packageName": "com.web2apk.freefire15b7",
+  "orientation": "landscape",
+  "permissions": [
+    "notification",
+    "audio",
+    "file_manager",
+    "wifi_state"
+  ]
 }
